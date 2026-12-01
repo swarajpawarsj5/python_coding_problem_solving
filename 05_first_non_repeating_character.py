@@ -21,3 +21,24 @@ def first_non_repeating_char(input):
 result = first_non_repeating_char(s)
 
 print(result if result else "No non-repeating character found")
+
+
+
+# using list based approach
+
+# s = "leetcode"
+
+# def first_non_repeating_char(input):
+#     for char in input:
+#         if input.count(char) == 1:
+#             return char
+
+#     return None
+
+
+# result = first_non_repeating_char(s)
+
+# if result:
+#     print("First non-repeating character:", result)
+# else:
+#     print("No non-repeating character found")
